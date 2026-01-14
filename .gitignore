@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+__init__.py
+*.lock
+.python-version
+
+# Virtual environments
+.venv
+
+# environment file
+.env
+
+# Logs and databases
+lightning_logs/
+
+# Models
+models/
+
+data/*

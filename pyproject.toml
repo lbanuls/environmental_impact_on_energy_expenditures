@@ -1,0 +1,32 @@
+[project]
+name = "environmental-impact-on-energy-expenditures"
+version = "0.1.0"
+description = "small project to regresh expected energy expenditures based on environmental impact"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyter>=1.1.1",
+    "kaggle>=1.8.2",
+    "lightning[extra]>=2.6.0",
+    "plotly>=6.5.0",
+    "polars>=1.36.1",
+    "pyarrow>=22.0.0",
+    "python-dotenv>=1.2.1",
+    "scikit-learn>=1.8.0",
+    "statsmodels>=0.14.6",
+    "torch",
+    "torchvision",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'win32'" },
+]
+torchvision = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
